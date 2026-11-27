@@ -1,0 +1,6 @@
+{
+  "name": "AutomataLab — DFA Construction & String Processing Visualizer",
+  "description": "Interactive Finite Automata simulation workbench for constructing Deterministic Finite Automata, compiling regular expressions via subset construction, and animating string processing paths with acceptance/rejection feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
